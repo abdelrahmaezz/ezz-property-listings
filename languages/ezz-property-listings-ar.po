@@ -1,0 +1,120 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ezz-property-listings 1.0.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: ezz-property-listings\n"
+
+msgid "Coming soon"
+msgstr "قريبًا"
+
+msgid "Under construction"
+msgstr "تحت الإنشاء"
+
+msgid "Ready to move"
+msgstr "جاهز للسكن"
+
+msgid "Project pages"
+msgstr "صفحات المشاريع"
+
+msgid "No projects match this search."
+msgstr "لا توجد مشاريع مطابقة لهذا البحث."
+
+msgid "Area"
+msgstr "المنطقة"
+
+msgid "All areas"
+msgstr "كل المناطق"
+
+msgid "Status"
+msgstr "الحالة"
+
+msgid "All statuses"
+msgstr "كل الحالات"
+
+msgid "Search"
+msgstr "بحث"
+
+msgid "Clear"
+msgstr "مسح"
+
+msgid "Projects"
+msgstr "المشاريع"
+
+msgid "Project"
+msgstr "مشروع"
+
+msgid "Add project"
+msgstr "إضافة مشروع"
+
+msgid "Edit project"
+msgstr "تعديل المشروع"
+
+msgid "Search projects"
+msgstr "البحث في المشاريع"
+
+msgid "No projects found."
+msgstr "لا توجد مشاريع."
+
+msgid "Areas"
+msgstr "المناطق"
+
+msgid "Add area"
+msgstr "إضافة منطقة"
+
+msgid "Statuses"
+msgstr "الحالات"
+
+msgid "Add status"
+msgstr "إضافة حالة"
+
+msgid "Starting price"
+msgstr "السعر يبدأ من"
+
+msgid "Unit types"
+msgstr "أنواع الوحدات"
+
+msgid "Unit sizes"
+msgstr "مساحات الوحدات"
+
+msgid "Delivery"
+msgstr "التسليم"
+
+msgctxt "price and currency"
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+msgid "EGP"
+msgstr "جنيه"
+
+msgid "Project details"
+msgstr "تفاصيل المشروع"
+
+msgid "Numbers only, for example 2500000."
+msgstr "أرقام فقط، مثل 2500000."
+
+msgid "For example: apartments, duplexes."
+msgstr "مثال: شقق، دوبلكس."
+
+msgid "For example: 90 to 210 m²."
+msgstr "مثال: من 90 إلى 210 م²."
+
+msgid "For example: end of 2027."
+msgstr "مثال: نهاية 2027."
+
+msgid "Listing settings"
+msgstr "إعدادات العرض"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Put this shortcode in any page to show the projects with the filter:"
+msgstr "ضع هذا الكود المختصر في أي صفحة لعرض المشاريع مع الفلتر:"
+
+msgid "Currency"
+msgstr "العملة"
+
+msgid "Shown beside prices. Leave it empty to use Egyptian pounds."
+msgstr "تظهر بجانب السعر. اتركها فارغة لاستخدام الجنيه المصري."

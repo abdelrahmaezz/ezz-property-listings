@@ -1,0 +1,120 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ezz-property-listings 1.0.0\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: ezz-property-listings\n"
+
+msgid "Coming soon"
+msgstr ""
+
+msgid "Under construction"
+msgstr ""
+
+msgid "Ready to move"
+msgstr ""
+
+msgid "Project pages"
+msgstr ""
+
+msgid "No projects match this search."
+msgstr ""
+
+msgid "Area"
+msgstr ""
+
+msgid "All areas"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "All statuses"
+msgstr ""
+
+msgid "Search"
+msgstr ""
+
+msgid "Clear"
+msgstr ""
+
+msgid "Projects"
+msgstr ""
+
+msgid "Project"
+msgstr ""
+
+msgid "Add project"
+msgstr ""
+
+msgid "Edit project"
+msgstr ""
+
+msgid "Search projects"
+msgstr ""
+
+msgid "No projects found."
+msgstr ""
+
+msgid "Areas"
+msgstr ""
+
+msgid "Add area"
+msgstr ""
+
+msgid "Statuses"
+msgstr ""
+
+msgid "Add status"
+msgstr ""
+
+msgid "Starting price"
+msgstr ""
+
+msgid "Unit types"
+msgstr ""
+
+msgid "Unit sizes"
+msgstr ""
+
+msgid "Delivery"
+msgstr ""
+
+msgctxt "price and currency"
+msgid "%1$s %2$s"
+msgstr ""
+
+msgid "EGP"
+msgstr ""
+
+msgid "Project details"
+msgstr ""
+
+msgid "Numbers only, for example 2500000."
+msgstr ""
+
+msgid "For example: apartments, duplexes."
+msgstr ""
+
+msgid "For example: 90 to 210 m²."
+msgstr ""
+
+msgid "For example: end of 2027."
+msgstr ""
+
+msgid "Listing settings"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Put this shortcode in any page to show the projects with the filter:"
+msgstr ""
+
+msgid "Currency"
+msgstr ""
+
+msgid "Shown beside prices. Leave it empty to use Egyptian pounds."
+msgstr ""
