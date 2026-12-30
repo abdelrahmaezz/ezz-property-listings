@@ -1,0 +1,47 @@
+.ezzpl { --ezzpl-line: rgba(110, 118, 129, 0.4); --ezzpl-accent: #14532d; }
+
+.ezzpl__filter {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: 12px;
+	margin-block-end: 24px;
+}
+
+.ezzpl .ezzpl__field { display: flex; margin: 0; flex-direction: column; gap: 4px; flex: 1 1 180px; font-size: 14px; }
+.ezzpl__field select,
+.ezzpl__filter button { box-sizing: border-box; min-height: 46px; margin: 0; padding: 8px 12px; border-radius: 6px; font: inherit; font-size: 16px; }
+.ezzpl__field select { width: 100%; border: 1px solid #7b8494; background-color: #fff; color: #1b1f24; }
+.ezzpl__filter button { border: 0; background: var(--ezzpl-accent); color: #fff; padding-inline: 24px; cursor: pointer; }
+.ezzpl__reset { padding-block: 10px; }
+
+.ezzpl__grid {
+	display: grid;
+	--ezzpl-gap: 24px;
+
+	/* Up to the chosen number of columns, and fewer when a card would be narrower than 240px. */
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, max(240px, (100% - (var(--ezzpl-columns, 3) - 1) * var(--ezzpl-gap)) / var(--ezzpl-columns, 3))), 1fr));
+	gap: var(--ezzpl-gap);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.ezzpl__card { margin: 0; border: 1px solid var(--ezzpl-line); border-radius: 8px; overflow: hidden; }
+.ezzpl .ezzpl__image { display: block; }
+.ezzpl .ezzpl__image img { display: block; width: 100%; max-width: 100%; height: auto; margin: 0; aspect-ratio: 3 / 2; object-fit: cover; }
+.ezzpl__body { padding: 16px; }
+.ezzpl__status { display: inline-block; padding: 3px 10px; border-radius: 4px; background: #e5f2ea; color: var(--ezzpl-accent); font-size: 13px; }
+.ezzpl__title { margin: 10px 0 4px; font-size: 20px; line-height: 1.35; }
+.ezzpl__title a { text-decoration: none; }
+.ezzpl__title a:hover { text-decoration: underline; }
+.ezzpl__area { margin: 0 0 12px; font-size: 15px; }
+
+.ezzpl__details { margin: 0; font-size: 15px; }
+.ezzpl__details div { display: flex; justify-content: space-between; gap: 16px; padding-block: 8px; border-block-start: 1px solid var(--ezzpl-line); }
+.ezzpl__details dt { font-weight: 400; }
+.ezzpl__details dd { margin: 0; font-weight: 600; text-align: end; }
+
+.ezzpl__pages { display: flex; flex-wrap: wrap; gap: 8px; margin-block-start: 24px; }
+.ezzpl__pages .page-numbers { padding: 8px 14px; border: 1px solid var(--ezzpl-line); border-radius: 6px; text-decoration: none; }
+.ezzpl__pages .current { background: var(--ezzpl-accent); color: #fff; }
